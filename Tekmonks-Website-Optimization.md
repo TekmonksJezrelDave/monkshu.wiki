@@ -67,4 +67,4 @@ cp -r server server1
 
 4. In relation to the CORS issue encountered, the issue occurred in the `expandIPv6Adrress` function of `backend/server/lib/utils.js`. This error stops the backend server from running thus producing CORS errors when APIs are requested.
 
-
+*  Solution: Changed host parameter in backend httpd.json configuration from `::` to `0.0.0.0`
