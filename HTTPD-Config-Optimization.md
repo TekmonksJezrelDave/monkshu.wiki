@@ -85,11 +85,15 @@ The file frontend/server/conf/httpd.json should be used to configure the built-i
  ]
 ```
 
-6. **redirects** - Redirects, {{{1...n}}} mean the nth matching group, starting from index 1 for the first one
+6. **redirects** - Redirects the user to a certain url or path. For example, the user access the http version of the url, he can be redirected to the https url
 ```json
-"redirects": [
-      {"http(.*)://localhost:8080/apps/test1/(.*)":"http{{{$1}}}://test1.monkshu.org:8080/apps/test1/{{{$2}}}"}
- ]
+{  
+"redirects":[  
+		{"^http://tekmonks.com/index.html$":"https://tekmonks.com/apps/tekmonks/index.html"},  
+		{"^http://tekmonks.com/$":"https://tekmonks.com/apps/tekmonks/index.html"},  
+		{"^http://tekmonks.com$":"https://tekmonks.com/apps/tekmonks/index.html"}  
+	],  
+}
 ```
 
 7. **rewriteurl** -  URL rewrite (just path), {{{1...n}}} mean the nth matching group, starting from index 1 for the first one
