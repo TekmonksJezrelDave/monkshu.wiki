@@ -151,20 +151,5 @@ _Note: need to install dependencies mentioned via npm_
 23.  **timeout** -  Server timeout waiting for response
 
 
-----------------------------------------
-
-
-## Tekmonks Website HTTPD/Server Optimization
-
-1. DiskCache parameter is not added on the httpd.json file from the repository, so we need to set manually and hard code the disk cache configuration
-
-
-* Need to install the following via npm
-> * [uglify-js](https://www.npmjs.com/package/uglify-js)
-> * [html-minifier](https://www.npmjs.com/package/html-minifier)
-> * [clean-css](https://www.npmjs.com/package/clean-css)
-> * [terser](https://www.npmjs.com/package/terser)
-
-
 
 
